@@ -94,3 +94,4 @@ We, Motivaze+1, are working on a game tracker to track backlogs, leave reviews, 
 ### User Roles & Workflows
 
 ### AI Assistance Disclosure
+Throughout this project, we used Claude to help assist with errors and debugging. It also helped guide us through the deployment process and explain so that we would understand and successfully deploy the app.
