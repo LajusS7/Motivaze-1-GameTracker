@@ -1,6 +1,20 @@
-# Motivaze-1-GameTracker | Full-Stack Game Backlog & Game Review Application
+### Motivaze-1-GameTracker | Full-Stack Game Backlog & Game Review Application
 
-We, Motivaze+1, are working on a game tracker to track backlogs, leave reviews, manage game activity, and track the platform and playtime of a game.
+We, Motivaze+1, developed GameTracker as a game tracking application that lets users browse game titles, manage and track personal game backlogs, view and share reviews on games, as well as keep track of game activity like the game platform and playtime.
+
+## Main Pages
+
+- **Home:** Main landing page that briefly introduces the application features and provides navigation to other sections.
+
+- **Log In:** Prompts the user for their Username and Password to see the game catalog and manage their personal dashboard. Provides nagivation to the Register page if user does not have an account already.
+
+- **Register:** Prompts the user to sign up by creating a Username and a Password, along with verifying their Password. Provides navigation to the Log In page if uesr has an account already.
+
+- **Catalog:** Allows users to browse and search the game catalog, which includes games from RAWG Video Game Database and custom games added by users. Users can add games to their personal library, view game reviews and create, edit, or delete their own reviews. Users can add custom games to the catalog if they cannot find it in the database.
+
+- **Dashboard:** Displays the user's personal game library and allows them to view their saved games, update each game's status, remove games from their library, and update each game's activity information.
+
+- **About:** Provides information about the GameTracker project team.
 
 ## Application Structure Overview
 
@@ -92,6 +106,21 @@ We, Motivaze+1, are working on a game tracker to track backlogs, leave reviews, 
 | DELETE | `/api/reviews/:id` | Yes (Owner) | Deletes an existing review | None | `200 OK` |
 
 ### User Roles & Workflows
+GaneTracker mainly supports registered users. Registered users can access their personalized library and features using their account information, meanwhile visitors have limited functionality while using the application and can only browse the games in the catalog.
+
+The typical workflow for a user is:
+
+1. **Register or Log in:** A new user will create an account username and verify their password, while existing users log in with their username and password.
+
+2. **Browse the Catalog:** User visits the Catalog page to browse and search available games. They can also add custom games to the catalog if it is not already available.
+
+3. **Add Games to Library:** User can select games they want to track and add them to their personal library.
+
+4. **Write & Manage Reviews:** User can view reviews for games and submit their own reviews using a rating from 1-5, along with adding text to it. They can also edit or delete their own reviews.
+
+5. **Manage Their Dashboard:** User can visit their Dashboard to view their personal game library. They can organize their tracked games by updating a game's status to one of the available options: 'Want to Play', 'Playing', 'Completed', or 'Dropped'. They can also remove games from their library.
+
+6. **Account & Theme:** User can change the theme from Light or Dark, and can log out of their account when they are finished.
 
 ### AI Assistance Disclosure
 Throughout this project, we used Claude to help assist with errors and debugging. It also helped guide us through the deployment process and explain so that we would understand and successfully deploy the app.
