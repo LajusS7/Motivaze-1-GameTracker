@@ -106,12 +106,21 @@ app.post("/api/games", requireAuth, async (req,res) => {
   }
 });
 
+//new
+app.get("/api/health", (req, res) => {
+  res.json({ status: "ok" });
+});
+
+//new
+const PORT = process.env.PORT || 3001;
+
 async function startServer() {
   try {
     await connectToDatabase();
 
-    app.listen(3001, () => {
-      console.log("API running on http://localhost:3001");
+    //changed 3001 to PORT
+    app.listen(PORT, () => {
+      console.log(`API running on port ${PORT}`);
     });
   } catch (error) {
     console.error("Could not start server:", error);
