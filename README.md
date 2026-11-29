@@ -90,3 +90,7 @@ We, Motivaze+1, are working on a game tracker to track backlogs, leave reviews, 
 | PUT | `/api/reviews/:id` | Yes (Owner) | Updates an existing review | `{ "rating": 4, "reviewText": "Updated review!" }` | `200 OK` |
 
 | DELETE | `/api/reviews/:id` | Yes (Owner) | Deletes an existing review | None | `200 OK` |
+
+### User Roles & Workflows
+
+### AI Assistance Disclosure
