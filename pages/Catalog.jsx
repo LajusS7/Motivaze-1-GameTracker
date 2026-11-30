@@ -29,7 +29,7 @@ function Catalog() {
     useEffect(() => {
         async function loadGames() {
             try {
-                const res = await fetch("http://localhost:3001/api/games");
+                const res = await fetch((import.meta.env.VITE_API_URL || "") + "/api/games");
                 if (!res.ok) throw new Error("Request failed: " + res.status);
                 const data = await res.json();
                 setGames(data);
